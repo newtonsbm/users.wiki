@@ -14,9 +14,9 @@ Como instalar o plugin Users
   `Configure::write('App.defaultEmail', 'email@email.com')`
 
 Exemplo de como configurar Email para utilizar Gmail:
-    `public $gmail = array(`
-        `'host' => 'ssl://smtp.gmail.com',`
-        `'port' => 465,`
-        `'username' => 'my@gmail.com',`
-        `'password' => 'secret'`
-    `);`
+    `public $gmail = array(
+        'host' => 'ssl://smtp.gmail.com',
+        'port' => 465,
+        'username' => 'my@gmail.com',
+        'password' => 'secret'
+    );`
