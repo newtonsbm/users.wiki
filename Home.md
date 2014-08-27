@@ -4,7 +4,7 @@ Como instalar o plugin Users
 
 1. Clonar os plugins search, utils e users para app/Plugin
 2. Configurar banco de dados e carregar o schema do plugin users
-   `./Console/app cake schema update -s 2 --plugins Users
+   `app/Console/cake schema create -s 2 --plugin Users
 3. Load dos plugins no arquivo bootstrap.php e principalmente carregar as rotas do plugin de usuários
   `CakePlugin::load('Search');
    CakePlugin::load('Utils');
