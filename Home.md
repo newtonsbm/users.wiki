@@ -1,22 +1,25 @@
 Welcome to the users wiki!
 
-Como instalar o plugin Users
+Installing the plugin Users
 
-1. Clonar os plugins search, utils e users para app/Plugin
-2. Configurar banco de dados e carregar o schema do plugin users
-   `app/Console/cake schema create -s 2 --plugin Users
-3. Load dos plugins no arquivo bootstrap.php e principalmente carregar as rotas do plugin de usuários
-  `CakePlugin::load('Search');
-   CakePlugin::load('Utils');
-   CakePlugin::load('Users', array('routes' => true));`
+1. Clone search plugins, utils and users in app/Plugin
+2. Set up the database and load the schema plugin users
+   `app/console/cake schema create --plugin Users
+3. Load the plugins in bootstrap.php file and upload the users mainly plugin routes
+  `CakePlugin::load( 'Search');
+   CakePlugin::load( 'Utils');
+   CakePlugin::load( 'Users' , array('routes' => true ));`
 
-4. Configurar o email lembrando de especificar no arquivo bootstrap.php: 
-  `Configure::write('App.defaultEmail', 'email@email.com')`
+4. Correctly configure email in app/Config
 
-Exemplo de como configurar Email para utilizar Gmail:
+Example of how to configure Email to use Gmail:
     `public $gmail = array(
-        'host' => 'ssl://smtp.gmail.com',
+        'host' => 'ssl://smtp.gmail.com'
         'port' => 465,
-        'username' => 'my@gmail.com',
+        'username' => 'my@gmail.com'
         'password' => 'secret'
     );`
+
+Make sure to enable "less secure apps" if you have trouble with gmail:
+
+thats all!
