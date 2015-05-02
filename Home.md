@@ -12,12 +12,15 @@ Welcome to the users wiki!
 
 4. Correctly configure email in app/Config
 5. Enable admin prefix routing in core.php
+
   `Configure::write('Routing.prefixes', array('admin'));`
+
 6. Register a new user in /users/register and change it in admin in users table altering collumn is_admin to value 1 and collumn role to value of 'admin' 
  
 ##FAQ
 
 Example of how to configure Email to use Gmail:
+
     `public $gmail = array(
         'host' => 'ssl://smtp.gmail.com'
         'port' => 465,
