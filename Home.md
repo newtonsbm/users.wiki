@@ -6,6 +6,7 @@ Welcome to the users wiki!
 2. Set up the database and load the schema plugin users
    `app/console/cake schema create --plugin Users
 3. Load the plugins in bootstrap.php file and upload the users mainly plugin routes
+
   `CakePlugin::load( 'Search');
    CakePlugin::load( 'Utils');
    CakePlugin::load( 'Users' , array('routes' => true ));`
